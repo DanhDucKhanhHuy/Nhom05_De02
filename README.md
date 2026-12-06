@@ -1,7 +1,7 @@
 # CN2 – Hệ chuyên gia Bác sĩ Lúa
 
 Gói bàn giao cho phần TV2 gồm tri thức có nguồn, 28 luật, suy diễn tiến và lùi,
-demo Pygame/web, kiểm thử và trả lời Q4.
+demo Pygame, kiểm thử và trả lời Q4.
 
 ## Chạy demo Pygame trên Windows với Python 3.11
 
@@ -27,15 +27,6 @@ Cần chạy xác nhận trên máy Python 3.11 trước buổi trình bày.
 .\.venv\Scripts\python.exe -m pytest
 ```
 
-Để chạy demo web và kiểm thử HTTP, cài thêm requirements-web.txt.
-
-```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements-web.txt
-.\.venv\Scripts\python.exe -m flask --app src.web run
-```
-
-Mở http://127.0.0.1:5000.
-
 ## Các tệp bàn giao
 
 - src/rules/rules.json, sources.json, vocabulary.json chứa luật, nguồn và câu hỏi.
@@ -44,7 +35,6 @@ Mở http://127.0.0.1:5000.
 - src/rules/bayes.py, ket_hop.py là phần phụ thuộc kết hợp do TV3 phụ trách.
 - src/contracts.py chứa kiểu dữ liệu dùng chung.
 - src/app/cn2_demo.py và giao_dien.py cung cấp demo Pygame.
-- src/web/ cung cấp demo Flask.
 - scripts/check_rules.py và tests/ dùng để kiểm tra.
 - docs/nguon_tri_thuc.md, doi_chieu_luat.md và interfaces.md dùng ghép phần báo cáo.
 - docs/cau_hoi/Q4.md là câu trả lời Q4.
